@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Салон Наращивания Волос Москва",
+  "description": "Премиальный салон красоты для наращивания волос в Москве с онлайн-записью, выбором услуг, мастеров, времени приема и галереей работ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
